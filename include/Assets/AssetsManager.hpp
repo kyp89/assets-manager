@@ -4,6 +4,7 @@
 #include <string>
 #include <unordered_map>
 #include <optional>
+#include <filesystem>
 
 namespace Assets {
     class AssetsManager {
@@ -11,7 +12,7 @@ namespace Assets {
             explicit AssetsManager(std::string assetsRoot);
             void registerAsset(const std::string& key, const std::string& relativePath);
             std::optional<std::string> resolvePath(const std::string& key) const;
-            bool has(std::string assetKey);
+            bool has(const std::string assetKey);
             void clear();
         protected:
             std::string _assetsRoot;

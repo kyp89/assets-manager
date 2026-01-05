@@ -4,6 +4,7 @@
 #include <iostream>
 #include <string>
 #include <map>
+#include <optional>
 
 #include <Assets/AssetsManager.hpp>
 
